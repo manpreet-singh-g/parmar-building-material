@@ -1,0 +1,22 @@
+import express from "express";
+import cors from "cors";
+import morgan from "morgan";
+import healthRoutes from "./routes/health.routes.js";
+import productRoutes from "./routes/product.routes.js";
+import recordRoutes from "./routes/record.routes.js";
+import dashboardRoutes from "./routes/dashboard.routes.js";
+import purchaseRoutes from "./routes/purchase.routes.js";
+import supplierRoutes from "./routes/supplier.routes.js";
+
+const app = express();
+app.use(cors({ origin: process.env.CLIENT_URL || "http://localhost:5173" }));
+app.use(express.json({ limit: "2mb" }));
+app.use(morgan("dev"));
+app.use("/api/health", healthRoutes);
+app.use("/api/products", productRoutes);
+app.use("/api/purchases", purchaseRoutes);
+app.use("/api/suppliers", supplierRoutes);
+app.use("/api/records", recordRoutes);
+app.use("/api/dashboard", dashboardRoutes);
+app.use((err, _req, res, _next) => res.status(500).json({ success: false, message: err.message || "Server error" }));
+export default app;

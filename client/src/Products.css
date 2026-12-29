@@ -1,0 +1,283 @@
+
+.products-page {
+  color: #1e293b;
+  width: 100%;
+}
+
+.products-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.products-breadcrumb {
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.products-heading h1 {
+  font-size: 24px;
+  margin: 7px 0;
+}
+
+.products-heading p {
+  color: #94a3b8;
+  font-size: 12px;
+  margin: 0;
+}
+
+.add-product-btn,
+.save-product-btn {
+  background: #2563eb;
+  color: white;
+  border: 0;
+  border-radius: 8px;
+  padding: 12px 18px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.add-product-btn:hover,
+.save-product-btn:hover {
+  background: #1d4ed8;
+}
+
+.products-error {
+  background: #fee2e2;
+  color: #b91c1c;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 18px;
+  font-size: 13px;
+}
+
+.product-form-card,
+.products-table-card,
+.product-summary > div {
+  background: white;
+  border: 1px solid #edf0f5;
+  border-radius: 12px;
+}
+
+.product-form-card {
+  padding: 22px;
+  margin-bottom: 20px;
+}
+
+.product-form-card h2,
+.products-table-heading h2 {
+  font-size: 16px;
+  margin: 0 0 6px;
+}
+
+.product-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+  margin-top: 20px;
+}
+
+.product-form-grid label {
+  display: grid;
+  gap: 8px;
+  color: #475569;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.product-form-grid input,
+.product-form-grid select,
+.product-form-grid textarea,
+.product-search {
+  width: 100%;
+  border: 1px solid #e2e8f0;
+  border-radius: 7px;
+  padding: 11px 12px;
+  background: white;
+  color: #1e293b;
+  outline: none;
+  font-size: 13px;
+}
+
+.product-form-grid input:focus,
+.product-form-grid select:focus,
+.product-form-grid textarea:focus,
+.product-search:focus {
+  border-color: #3b82f6;
+}
+
+.product-form-grid textarea {
+  min-height: 75px;
+  resize: vertical;
+}
+
+.product-description {
+  grid-column: 1 / -1;
+}
+
+.product-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.cancel-btn {
+  background: #f1f5f9;
+  color: #475569;
+  border: 0;
+  border-radius: 7px;
+  padding: 11px 18px;
+  cursor: pointer;
+}
+
+.product-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.product-summary > div {
+  padding: 19px;
+  display: grid;
+  gap: 12px;
+}
+
+.product-summary span {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.product-summary strong {
+  font-size: 25px;
+  color: #111827;
+}
+
+.products-table-card {
+  padding: 20px;
+}
+
+.products-table-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.products-table-heading p {
+  color: #94a3b8;
+  font-size: 11px;
+  margin: 0;
+}
+
+.product-search {
+  max-width: 250px;
+}
+
+.products-table-wrap {
+  overflow-x: auto;
+}
+
+.products-table-wrap table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.products-table-wrap th {
+  background: #f8fafc;
+  color: #94a3b8;
+  font-size: 10px;
+  padding: 13px 10px;
+}
+
+.products-table-wrap td {
+  padding: 15px 10px;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 12px;
+  color: #475569;
+}
+
+.products-table-wrap td strong {
+  color: #1e293b;
+}
+
+.stock-status {
+  padding: 5px 9px;
+  border-radius: 20px;
+  font-size: 10px;
+}
+
+.stock-status.available {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.stock-status.low {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.products-message {
+  text-align: center;
+  color: #94a3b8;
+  padding: 30px 10px;
+  font-size: 13px;
+}
+
+@media (max-width: 650px) {
+  .products-heading,
+  .products-table-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .product-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .product-description {
+    grid-column: auto;
+  }
+
+  .product-summary {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .product-search {
+    max-width: none;
+  }
+}
+.edit-product-btn {
+  background: #e8efff;
+  color: #2457c5;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.edit-product-btn:hover {
+  background: #d5e2ff;
+}
+.deactivate-product-btn {
+  background: #fff0f0;
+  color: #c62828;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-left: 6px;
+}
+
+.deactivate-product-btn:hover {
+  background: #ffe0e0;
+}

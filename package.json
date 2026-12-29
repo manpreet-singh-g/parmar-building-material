@@ -1,0 +1,14 @@
+{
+  "name": "parmar-building-material",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Parmar Building Material - Business Management System",
+  "packageManager": "pnpm@11.11.0",
+  "scripts": {
+    "dev": "pnpm --parallel --filter client --filter server dev",
+    "dev:client": "pnpm --filter client dev",
+    "dev:server": "pnpm --filter server dev",
+    "build": "pnpm --filter client build",
+    "lint": "pnpm --recursive lint"
+  }
+}

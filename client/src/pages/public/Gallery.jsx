@@ -1,0 +1,2 @@
+import { Link } from "react-router-dom";
+export default function Gallery(){return <div className="content-page"><span className="eyebrow">GALLERY</span><h1>Our materials and work</h1><p className="lead">Photos of our products, material stock and deliveries can be added here.</p><div className="gallery-empty"><div>PBM</div><h3>Gallery coming soon</h3><p>We are preparing photographs to showcase our building materials.</p><Link className="btn btn-primary" to="/contact">Contact us</Link></div></div>}
